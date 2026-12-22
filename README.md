@@ -17,7 +17,7 @@
 
 ## შეცდომა
 ```
- ReferenceError: distancKm is not defined
- ცვლადის სახელში ასო e გამომრჩა და distanceKm-ის ნაცვლად distancKm დავწერე.
+ReferenceError: distancKm is not defined
+ცვლადის სახელში ასო e გამომრჩა და distanceKm-ის ნაცვლად distancKm დავწერე.
 სახელი distanceKm-ით შევცვალე და პროგრამა თავიდან გავუშვი.
 ```
